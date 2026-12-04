@@ -132,3 +132,85 @@ student["age"] = 24
 print(student)
 
 # removing information
+
+
+# operators
+# arithmetic operators
+
+# addition
+a = 10
+b = 5
+
+result = a + b
+
+print(result)
+
+# substraction
+a = 20
+b = 8
+
+result = a - b
+
+print(result)
+
+# multiplication
+a = 10
+b = 5
+
+result = a * b
+
+print(result)
+
+# division
+a = 20
+b = 4
+
+result = a / b
+
+print(result)
+
+# floor division
+a = 17
+b = 5
+
+result = a // b
+
+print(result)
+
+# modulo
+a = 17
+b = 5
+
+result = a % b
+
+print(result)
+
+
+# exponentiation
+a = 2
+b = 3
+
+result = a ** b
+
+print(result)
+
+# comparison operators
+# equal to
+a = 10
+b = 10
+
+print(a == b)
+
+# not equal to
+a = 10
+b = 5
+
+print(a != b)
+
+# greater than
+print(20 > 10)
+
+# less than
+age = 18
+
+print(age >= 18)
