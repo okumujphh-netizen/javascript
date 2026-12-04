@@ -214,3 +214,114 @@ print(20 > 10)
 age = 18
 
 print(age >= 18)
+
+# assignement operators
+# simple operators
+balance = 1000
+
+# addition assignement
+balance = 1000
+
+balance += 500
+
+print(balance)
+
+# substraction assignement
+balance = 1000
+
+balance -= 200
+
+print(balance)
+
+# multplication assignement
+price = 100
+
+price *= 3
+
+print(price)
+
+# division assignement
+number = 100
+
+number /= 4
+
+print(number)
+
+# modulo assignement
+number = 17
+
+number %= 5
+
+print(number)
+
+# exponentiation assignement
+number = 2
+
+number **= 3
+
+print(number)
+
+# logical operators
+# AND
+
+age = 23
+has_id = True
+
+if age >= 18 and has_id:
+    print("Access granted")
+else:
+    print("Access denied")
+
+
+    # OR
+
+    is_admin = False
+is_manager = True
+
+if is_admin or is_manager:
+    print("You can access this section")
+else:
+    print("Access denied")
+
+
+#NOT
+is_blocked = False
+
+if not is_blocked:
+    print("Account is active")
+
+
+    # if statement
+    shipment_status = "Delivered"
+
+if shipment_status == "Delivered":
+    print("Shipment successfully delivered")
+
+    # elif statement
+    marks = 85
+
+if marks >= 90:
+    print("Grade A")
+
+elif marks >= 80:
+    print("Grade B")
+
+elif marks >= 70:
+    print("Grade C")
+
+elif marks >= 60:
+    print("Grade D")
+
+else:
+    print("Fail")
+
+
+    # else statement
+    balance = 500
+withdrawal = 1000
+
+if balance >= withdrawal:
+    print("Withdrawal successful")
+
+else:
+    print("Insufficient funds")
