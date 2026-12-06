@@ -333,3 +333,36 @@ else:
 while number <= 5:
     print(number)
     number += 1
+
+    #intialization
+    fruits = ["Apple", "Banana", "Mango"]
+
+for fruit in fruits:
+    print(fruit)
+
+    #implicit condition
+    number = 1
+
+while number <= 5:
+    print(number)
+    number += 1
+
+    #looping through a string
+    word = "PYTHON"
+
+for letter in word:
+    print(letter)
+
+    #looping through a tuple
+    cities = ("Nairobi", "Mombasa", "Kisumu")
+
+for city in cities:
+    print(city)
+
+    #looping through a dictionary
+    cities = ("Nairobi", "Mombasa", "Kisumu")
+
+for city in cities:
+    print(city)
+
+    
