@@ -365,4 +365,13 @@ for city in cities:
 for city in cities:
     print(city)
 
-    
+    #function
+    def calculate_shipping(weight, rate):
+    shipping_cost = weight * rate
+    return shipping_cost
+
+shipment_1 = calculate_shipping(100, 50)
+shipment_2 = calculate_shipping(200, 50)
+
+print(shipment_1)
+print(shipment_2)
